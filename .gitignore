@@ -4,6 +4,7 @@
 *.log
 *.o
 *.trs
+*~
 aclocal.m4
 autom4te.cache
 config.aux
